@@ -1,0 +1,44 @@
+[
+    {
+        "id": "minerals",
+        "name": "Минералы (Minerals)",
+        "code": "MIN",
+        "rateToBase": 1,
+        "description": "Базовый строительный ресурс всех фракций сектора Копрулу."
+    },
+    {
+        "id": "vespene",
+        "name": "Газ Веспен (Vespene Gas)",
+        "code": "VSP",
+        "rateToBase": 2.5,
+        "description": "Высокоэнергетический газ для сложных технологий и элитных войск."
+    },
+    {
+        "id": "terrazine",
+        "name": "Терразин (Terrazine)",
+        "code": "TRZ",
+        "rateToBase": 15,
+        "description": "Редкий псионный газ, почитаемый талдаримами как «Дыхание Творения»."
+    },
+    {
+        "id": "credits",
+        "name": "Кредиты Доминиона (Credits)",
+        "code": "CRD",
+        "rateToBase": 0.05,
+        "description": "Официальная финансовая валюта наемников и правительства Терранов."
+    },
+    {
+        "id": "solarite",
+        "name": "Соларит (Solarite)",
+        "code": "SLR",
+        "rateToBase": 50,
+        "description": "Сверхплотный источник энергии для систем «Копья Адуна» протоссов."
+    },
+    {
+        "id": "biomass",
+        "name": "Биомасса (Biomass)",
+        "code": "BIO",
+        "rateToBase": 8,
+        "description": "Генетический материал Роя для эволюции и мутации зергов."
+    }
+]

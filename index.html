@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>StarCraft Site</title>
     <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/sc_exchanger.css">
 </head>
 <body>
     <!-- здесь кнопки навигации -->
@@ -114,13 +115,60 @@
         </a>
     </div>
 
+    <!-- перед контентом -->
     <div class="frontend">
-        <div class="circle-button" id="up">
-            <img src="imgs/arrowup.png" alt="">
+        <!-- кнопки -->
+        <div class="buttons-index">
+            <!-- модальное окно -->
+            <div>
+                <button class="open-modal-btn" id="openModalBtn">
+                    <img src="imgs/exchange.png" alt="">
+                </button>
+            </div>
+            <!-- стрелка вверх -->
+            <div class="circle-button" id="up">
+                <img src="imgs/arrowup.png" alt="">
+            </div>
+        </div>
+        
+
+        <!-- модальное окно для конвертации валют -->
+        <div class="modal-overlay-exchanger" id="modalOverlayExchanger">
+            <div class="sc2-modal">
+                <div class="modal-header">
+                    <div class="modal-title">Обменник Копрулу</div>
+                    <button class="close-btn" id="closeModalBtn">✕</button>
+                </div>
+
+                <div class="control-group">
+                    <label for="amountInput">Количество ресурса</label>
+                    <input type="number" id="amountInput" value="100" min="0" step="any">
+                </div>
+
+                <div class="control-group">
+                    <label for="fromCurrency">Отдаете (Исходная валюта)</label>
+                    <select id="fromCurrency"></select>
+                </div>
+
+                <div class="swap-container">
+                    <button class="swap-btn" id="swapBtn">⇅ Инвертировать</button>
+                </div>
+
+                <div class="control-group">
+                    <label for="toCurrency">Получаете (Целевая валюта)</label>
+                    <select id="toCurrency"></select>
+                </div>
+
+                <div class="result-box">
+                    <div class="result-value" id="resultDisplay">0.00</div>
+                    <div class="result-desc" id="descDisplay">Инициализация протокола обмена...</div>
+                </div>
+            </div>
         </div>
     </div>
 
     <!-- JS -->
     <script src="js/arrow.js"></script>
+    <script src="js/exchanger.js"></script>
 </body>
 </html>

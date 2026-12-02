@@ -1,0 +1,171 @@
+/* ================================ конвертер валют ================================ */
+.buttons-index {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.open-modal-btn {
+  all: unset;
+  box-sizing: border-box;
+  cursor: pointer;
+}
+
+.open-modal-btn img {
+  width: 50px;
+  height: 50px;
+  border-radius: 100%;
+  object-fit: contain;
+  border: 2px solid #00a2ff;
+}
+
+.modal-overlay-exchanger {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(2, 6, 15, 0.85);
+    backdrop-filter: blur(4px);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    opacity: 0;
+    visibility: hidden;
+    transition: all 0.25s ease;
+    z-index: 1000;
+}
+
+.modal-overlay-exchanger.active {
+    opacity: 1;
+    visibility: visible;
+}
+
+.sc2-modal {
+    background: linear-gradient(145deg, #0b192c 0%, #060e1a 100%);
+    border: 2px solid #0284c7;
+    box-shadow: 0 0 30px rgba(2, 132, 199, 0.5), inset 0 0 20px rgba(14, 165, 233, 0.15);
+    width: 440px;
+    max-width: 92%;
+    padding: 25px;
+    position: relative;
+    clip-path: polygon(18px 0, 100% 0, 100% calc(100% - 18px), calc(100% - 18px) 100%, 0 100%, 0 18px);
+    transform: scale(0.95);
+    transition: transform 0.25s ease;
+}
+
+.modal-overlay-exchanger.active .sc2-modal {
+    transform: scale(1);
+}
+
+.modal-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid rgba(56, 189, 248, 0.3);
+    padding-bottom: 12px;
+    margin-bottom: 20px;
+}
+
+.modal-title {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 18px;
+    color: #38bdf8;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    text-shadow: 0 0 8px rgba(56, 189, 248, 0.5);
+}
+
+.close-btn {
+    background: transparent;
+    border: 1px solid #ef4444;
+    color: #ef4444;
+    font-family: 'Orbitron', sans-serif;
+    font-weight: bold;
+    width: 28px;
+    height: 28px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.close-btn:hover {
+    background: #ef4444;
+    color: #fff;
+    box-shadow: 0 0 10px rgba(239, 68, 68, 0.6);
+}
+
+.control-group {
+    margin-bottom: 16px;
+}
+
+label {
+    display: block;
+    font-size: 12px;
+    text-transform: uppercase;
+    color: #7dd3fc;
+    margin-bottom: 6px;
+    letter-spacing: 0.8px;
+}
+
+input, select {
+    width: 100%;
+    background: #040911;
+    border: 1px solid #0369a1;
+    color: #f0f9ff;
+    padding: 10px 12px;
+    font-size: 15px;
+    font-family: 'Orbitron', sans-serif;
+    outline: none;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+input:focus, select:focus {
+    border-color: #38bdf8;
+    box-shadow: 0 0 10px rgba(56, 189, 248, 0.3);
+}
+
+.swap-container {
+    display: flex;
+    justify-content: center;
+    margin: 8px 0 14px;
+}
+
+.swap-btn {
+    background: #0c223b;
+    border: 1px solid #38bdf8;
+    color: #38bdf8;
+    padding: 6px 16px;
+    font-family: 'Orbitron', sans-serif;
+    font-size: 12px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.swap-btn:hover {
+    background: #38bdf8;
+    color: #040911;
+}
+
+.result-box {
+    margin-top: 20px;
+    padding: 15px;
+    background: rgba(2, 132, 199, 0.12);
+    border-left: 3px solid #38bdf8;
+    border-right: 3px solid #38bdf8;
+}
+
+.result-value {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 20px;
+    font-weight: 700;
+    color: #38bdf8;
+    margin-bottom: 6px;
+    word-break: break-all;
+}
+
+.result-desc {
+    font-size: 12px;
+    color: #94a3b8;
+    line-height: 1.4;
+}
