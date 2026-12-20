@@ -1,5 +1,5 @@
 // JSON
-const DATA_URL = 'heroes.json';
+const DATA_URL = '../json/heroes.json';
 // Контейнер с карточками
 const cardsContainer = document.querySelector('.cards-container');
 
@@ -102,7 +102,7 @@ if (heroForm) {
         // значения из полей
         const id = heroIdInput.value;
         const name = heroNameInput.value.trim();
-        const image = heroImageInput.value.trim() || 'imgs/heroes/default.webp';
+        const image = heroImageInput.value.trim() || '../media//heroes/default.webp';
         const description = heroDescriptionInput.value.trim();
 
         // если ничо не заполнили

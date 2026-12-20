@@ -2,49 +2,49 @@
   {
     "id": 1,
     "name": "Джим Рейнор",
-    "image": "imgs/heroes/Jim Reinor.webp",
+    "image": "../media/images/heroes/Jim Reinor.webp",
     "description": "Главный герой вселенной StarCraft, прошедший путь от колониального маршала до лидера повстанцев и легендарного космического ковбоя."
   },
   {
     "id": 2,
     "name": "Сара Керриган",
-    "image": "imgs/heroes/Sara.webp",
+    "image": "../media/images/heroes/Sara.webp",
     "description": "Один из ключевых персонажей вселенной StarCraft, прошедшая путь от сильнейшего терранского псионика-призрака до грозной предводительницы инопланетного Роя."
   },
   {
     "id": 3,
     "name": "Зератул",
-    "image": "imgs/heroes/zeratul.webp",
+    "image": "../media/images/heroes/zeratul.webp",
     "description": "Прославленный темный прелат расы неразим во вселенной StarCraft, посвятивший свою многовековую жизнь служению сородичам и поискам древних пророчеств."
   },
   {
     "id": 4,
     "name": "Арктур Мемск",
-    "image": "imgs/heroes/Arktur.webp",
+    "image": "../media/images/heroes/Arktur.webp",
     "description": "Один из главных антагонистов вселенной StarCraft, прошедший путь от амбициозного золотоискателя до расчетливого революционера и первого императора Доминиона терранов."
   },
   {
     "id": 5,
     "name": "Артанис",
-    "image": "imgs/heroes/Artanis.webp",
+    "image": "../media/images/heroes/Artanis.webp",
     "description": "Один из главных протагонистов вселенной StarCraft, ставший самым молодым вершителем и легендарным иерархом, объединившим расу протоссов.."
   },
   {
     "id": 6,
     "name": "Тайкус Финдли",
-    "image": "imgs/heroes/Tychus.webp",
+    "image": "../media/images/heroes/Tychus.webp",
     "description": "Харизматичный бывший солдат Конфедерации, осужденный преступник и давний боевой товарищ Джима Рейнора во вселенной StarCraft."
   },
   {
     "id": 7,
     "name": "Амун",
-    "image": "imgs/heroes/Amon.webp",
+    "image": "../media/images/heroes/Amon.webp",
     "description": "Древнее космическое божество и главный антагонист вселенной StarCraft, также известный как Тёмный Бог или Падший зел-нага."
   },
   {
     "id": 8,
     "name": "Аларак",
-    "image": "imgs/heroes/Alarak.webp",
+    "image": "../media/images/heroes/Alarak.webp",
     "description": "Высокомерный, коварный и прагматичный Владыка фракции Талдаримов, жестоких протоссов, долгое время слепо поклонявшихся Падшему богу."
   }
 ]
