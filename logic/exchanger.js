@@ -16,7 +16,7 @@ const descDisplay = document.getElementById('descDisplay');
 async function loadCurrencies() {
     try {
         // Отправляем запрос на получение JSON-файла
-        const response = await fetch('exchanger.json');
+        const response = await fetch('../json/exchanger.json');
         
         // Проверяем, успешно ли завершился HTTP-запрос
         if (!response.ok) {
